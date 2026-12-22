@@ -76,6 +76,9 @@ IP-CIDR,172.16.0.0/12,DIRECT
 IP-CIDR,127.0.0.0/8,DIRECT
 DOMAIN-SUFFIX,ir,DIRECT
 DOMAIN-SUFFIX,chabokan.net,DIRECT
+DOMAIN-SUFFIX,melipayamak.com,DIRECT
+DOMAIN-SUFFIX,shetabanhost.com,DIRECT
+DOMAIN-SUFFIX,sheltertm.com,DIRECT
 DOMAIN-SUFFIX,hamravesh.com,DIRECT
 DOMAIN-SUFFIX,snapp.market,DIRECT
 DOMAIN-SUFFIX,sdb247.com,DIRECT
@@ -115,6 +118,9 @@ var xrayManualBlock = []string{
 var xrayManualDirect = []string{
 	"domain:ir",
 	"domain:chabokan.net",
+	"domain:melipayamak.com",
+	"domain:shetabanhost.com",
+	"domain:sheltertm.com",
 	"domain:hamravesh.com",
 	"domain:snapp.market",
 	"domain:sdb247.com",
