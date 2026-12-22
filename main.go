@@ -77,6 +77,7 @@ IP-CIDR,127.0.0.0/8,DIRECT
 DOMAIN-SUFFIX,ir,DIRECT
 DOMAIN-SUFFIX,chabokan.net,DIRECT
 DOMAIN-SUFFIX,melipayamak.com,DIRECT
+DOMAIN-SUFFIX,payamak-panel.com,DIRECT
 DOMAIN-SUFFIX,shetabanhost.com,DIRECT
 DOMAIN-SUFFIX,sheltertm.com,DIRECT
 DOMAIN-SUFFIX,hamravesh.com,DIRECT
@@ -119,6 +120,7 @@ var xrayManualDirect = []string{
 	"domain:ir",
 	"domain:chabokan.net",
 	"domain:melipayamak.com",
+	"domain:payamak-panel.com",
 	"domain:shetabanhost.com",
 	"domain:sheltertm.com",
 	"domain:hamravesh.com",
