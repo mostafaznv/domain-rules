@@ -85,6 +85,7 @@ DOMAIN-SUFFIX,snapp.market,DIRECT
 DOMAIN-SUFFIX,sdb247.com,DIRECT
 DOMAIN-SUFFIX,telewebion.net,DIRECT
 DOMAIN-SUFFIX,s3mer.net,DIRECT
+DOMAIN-SUFFIX,fc-perspolis.com,DIRECT
 DOMAIN-KEYWORD,apple.com,DIRECT
 DOMAIN,safebrowsing.googleapis.com,DIRECT
 DOMAIN,apple-safebrowsing.googleapis.com,DIRECT
@@ -128,6 +129,7 @@ var xrayManualDirect = []string{
 	"domain:sdb247.com",
 	"domain:telewebion.net",
 	"domain:s3mer.net",
+	"domain:fc-perspolis.com",
 	"keyword:apple.com",
 	"full:safebrowsing.googleapis.com",
 	"full:apple-safebrowsing.googleapis.com",
